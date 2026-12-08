@@ -1,6 +1,6 @@
 pub fn kth_factor(n: i32, k: i32) -> i32 {
     let mut counter = k;
-    for i in 1..=n+1 {
+    for i in 1..=n + 1 {
         if n % i == 0 {
             counter -= 1;
             if counter == 0 {
@@ -13,9 +13,9 @@ pub fn kth_factor(n: i32, k: i32) -> i32 {
 
 #[cfg(test)]
 mod factor_tests {
-    use parameterized::parameterized;
-    use parameterized::ide;
     use crate::factors::factors::kth_factor;
+    use parameterized::ide;
+    use parameterized::parameterized;
 
     ide!();
 

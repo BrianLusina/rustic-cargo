@@ -20,8 +20,8 @@ pub fn reverse_words(s: String) -> String {
 #[cfg(test)]
 mod reverse_words_tests {
     use super::reverse_words;
-    use parameterized::parameterized;
     use parameterized::ide;
+    use parameterized::parameterized;
 
     ide!();
 

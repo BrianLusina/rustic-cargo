@@ -2,9 +2,9 @@ pub fn search_matrix_ii(matrix: Vec<Vec<i32>>, target: i32) -> bool {
     if matrix.is_empty() || matrix[0].is_empty() {
         return false;
     }
-    
+
     let n_cols = matrix[0].len();
-    
+
     for row in matrix {
         let mut left = 0;
         let mut right = n_cols - 1;
@@ -27,15 +27,15 @@ pub fn search_matrix_ii(matrix: Vec<Vec<i32>>, target: i32) -> bool {
             return true;
         }
     }
-    
+
     false
 }
 
 #[cfg(test)]
 mod search_2d_matrix_tests {
-    use parameterized::parameterized;
-    use parameterized::ide;
     use super::search_matrix_ii;
+    use parameterized::ide;
+    use parameterized::parameterized;
 
     ide!();
 

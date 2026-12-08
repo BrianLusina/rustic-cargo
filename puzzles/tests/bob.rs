@@ -2,8 +2,8 @@ use puzzles::bob::bob::*;
 
 #[cfg(test)]
 mod bob_tests {
-    use parameterized::parameterized;
     use parameterized::ide;
+    use parameterized::parameterized;
     use puzzles::bob::bob::*;
 
     ide!();

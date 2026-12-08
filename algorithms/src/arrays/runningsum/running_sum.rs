@@ -8,7 +8,7 @@ pub fn running_sum(nums: Vec<i32>) -> Vec<i32> {
 
 #[cfg(test)]
 mod running_sum_tests {
-    use parameterized::{parameterized, ide};
+    use parameterized::{ide, parameterized};
 
     ide!();
 

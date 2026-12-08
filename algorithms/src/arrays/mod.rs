@@ -1,2 +1,2 @@
-pub mod sortedsquaredarray;
 pub mod runningsum;
+pub mod sortedsquaredarray;
